@@ -1,0 +1,27 @@
+/* Page background */
+body {
+  background-color: #dfefff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header section */
+header {
+  background-color: #004aad;
+  padding: 20px;
+}
+
+/* Heading style */
+h1 {
+  color: white;
+  font-size: 45px;
+}
+
+/* Paragraph style */
+p {
+  color: green;
+  font-size: 20px;
+  margin-top: 10px;
+}
